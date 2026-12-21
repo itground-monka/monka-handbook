@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3 — 2026-12-21
+
+Dice, generators and styles; field cards; the evening tournament and how its MCoin turns into your own board and dice. Screens of the inventory, the dice preview, a dice capsule and its odds, the styles window, the Field screen and dice rolled on the board. Two FAQ questions, new glossary terms, tournament and customisation rows in both READMEs.
+
 ## v1.2 — 2026-12-21
 
 "A Monopoly alternative you can play online" section in both READMEs, a Monopoly alternative question in the FAQ, keyword in CITATION.cff.

@@ -33,6 +33,17 @@
 | Inventory | Инвентарь | Account items |
 | Field card | Карточка поля | Art for a board cell |
 | Dice style | Стиль кубиков | Look of the dice |
+| Dice set | Набор кубиков | Ready-made dice you equip |
+| Dice capsule | Капсула кубиков | Opens without a key into one unique assembled die |
+| Assemble / Assembled die | Собрать / Собранный кубик | A die with six random faces from a set |
+| Generator | Генератор | Animated dice that roll instead of ordinary dice |
+| Face style / Colour / Background | Стиль граней / Цвет / Фон | Looks of assembled dice, generators and Classic dice |
+| Chronicle | Хроника | Counter that tracks rolls and games and opens new looks |
+| Pour in | Влить | Turn a spare copy into progress for the same item |
+| Seed | Seed | Server-wide serial number of an item |
+| Disenchant | Распылить | Turn an item into Dust |
+| Field | Поле | Screen where field cards are put on cells |
+| Evening tournament | Вечерний турнир | Daily tournament 20:00–22:00 Moscow time |
 | Case / Key | Кейс / Ключ | Item container and what opens it |
 | Market | Рынок | Player listings for MCoin |
 | Dust | Пыль | Currency from disenchanting |

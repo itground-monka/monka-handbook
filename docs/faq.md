@@ -32,6 +32,12 @@ Yes. Open the Activities menu in a voice channel or call and choose Monka. See [
 ### Do items make me stronger?
 Dice styles are purely visual and do not change rolls. A field card on your own company can add a rent bonus when you control its niche; the bonus is shown on the card.
 
+### Are there tournaments in Monka?
+Yes, an evening tournament every day from 20:00 to 22:00 Moscow time. Casual and Fast matches played in that window earn points, and the top three win MCoin. See [Evening tournament](items-and-platform.md#evening-tournament).
+
+### Can I customise my board and dice?
+Yes. Dice sets, assembled dice and generators change how your rolls look, and field cards put your own art on company cells. Buy them with MCoin in the shop or on the market and open new styles by playing. See [Dice, generators and styles](items-and-platform.md#dice-generators-and-styles).
+
 ### Can I trade money with another player?
 Only with your teammate in 2v2. Outside a team, a trade must include companies and pass the game's value checks. See [How a match works](match-rules.md#trades-between-players).
 

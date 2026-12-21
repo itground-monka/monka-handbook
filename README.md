@@ -22,6 +22,8 @@ This handbook is the open reference for the game, written by the Monka team: mod
 | Players | 2–4 per table: duel, free-for-all for 3 or 4, 2v2 teams |
 | Modes | Casual, Fast, Competitive (ranked, with seasons) |
 | Bots | Bot rooms in Casual and Fast; Bot Match in Competitive |
+| Tournaments | Evening tournament every day, 20:00–22:00 Moscow time, MCoin prizes for the top three |
+| Customisation | Dice sets, generators and field cards with styles that open as you play; looks only, rolls stay fair |
 | Board | 40 cells, 10 niches of companies |
 | Match length | A duel usually takes 10–15 minutes, a four-player table about 18 |
 | Languages | English and Russian |
@@ -52,7 +54,7 @@ More in the guide [Games like Monopoly to play online with friends](https://monk
 - [`data/board.csv`](data/board.csv) · [`data/modes.csv`](data/modes.csv) · [`data/trade-rules.json`](data/trade-rules.json)
 
 **Between matches**
-- [Items, market and the platform](docs/items-and-platform.md) — inventory, rarity, MCoin, market, VIP, clans, chats
+- [Items, market and the platform](docs/items-and-platform.md) — inventory, dice and generators, styles, field cards, evening tournament, MCoin, market, VIP, clans, chats
 
 **Reference**
 - [FAQ](docs/faq.md)
