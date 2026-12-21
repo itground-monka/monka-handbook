@@ -1,0 +1,21 @@
+{
+  "checked": "2026-12-21",
+  "source": "Monka game rules, https://monka.space/articles/property-trading/",
+  "company_value": "purchase price; half of the purchase price if the company is mortgaged",
+  "offers_per_round": 3,
+  "answer_time_seconds": 15,
+  "blocked": [
+    "offers while an auction is running",
+    "companies of a niche that already has upgrades"
+  ],
+  "outside_a_team": {
+    "money_for_money": { "allowed": false },
+    "money_for_companies": { "allowed": true, "money_at_least_company_value": true, "max_value_ratio": 2 },
+    "companies_for_companies": { "allowed": true, "min_side_value": 1000, "max_value_ratio": 2 }
+  },
+  "between_2v2_teammates": {
+    "money_for_money": { "allowed": true },
+    "value_limits": false,
+    "note": "the only way to move money to a teammate"
+  }
+}

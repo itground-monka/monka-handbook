@@ -1,0 +1,41 @@
+cell,type,name_en,name_ru,niche,price,rent_0,rent_1,rent_2,rent_3,rent_4,rent_5,upgrade_price,mortgage_payout,redeem_cost
+1,start,Spawn point,Место спавна,,,,,,,,,,,
+2,company,Perfumery 1,Парфюмерия 1,perfumery,600,20,100,300,900,1600,2500,500,500,600
+3,chance,Chance,Рандом,,,,,,,,,,,
+4,company,Perfumery 2,Парфюмерия 2,perfumery,600,40,200,600,1800,3200,4500,500,500,600
+5,tax,Income tax,Налог на прибыль,,,,,,,,,,,
+6,vehicles,Vehicles 1,Транспорт 1,vehicles,2000,,,,,,,,1000,1200
+7,company,Fashion 1,Мода 1,fashion,1000,60,300,900,2700,4000,5500,500,500,600
+8,chance,Chance,Рандом,,,,,,,,,,,
+9,company,Fashion 2,Мода 2,fashion,1000,60,300,900,2700,4000,5500,500,500,600
+10,company,Fashion 3,Мода 3,fashion,1200,80,400,1000,3000,4500,6000,500,500,600
+11,jail,Jail by the beach,СИЗО у пляжа,,,,,,,,,,,
+12,company,Web services 1,Веб-сервисы 1,web_services,1400,100,500,1500,4500,6250,7500,750,750,900
+13,developers,Developers 1,Разработчики 1,developers,1500,,,,,,,,750,900
+14,company,Web services 2,Веб-сервисы 2,web_services,1400,100,500,1500,4500,6250,7500,750,750,900
+15,company,Web services 3,Веб-сервисы 3,web_services,1600,120,600,1800,5000,7000,9000,750,750,900
+16,vehicles,Vehicles 2,Транспорт 2,vehicles,2000,,,,,,,,1000,1200
+17,company,Beverages 1,Напитки 1,beverages,1800,140,700,2000,5500,7500,9500,1000,1000,1200
+18,chance,Chance,Рандом,,,,,,,,,,,
+19,company,Beverages 2,Напитки 2,beverages,1800,140,700,2000,5500,7500,9500,1000,1000,1200
+20,company,Beverages 3,Напитки 3,beverages,2000,160,800,2200,6000,8000,10000,1000,1000,1200
+21,corner,Park,Парк,,,,,,,,,,,
+22,company,Airlines 1,Авиалинии 1,airlines,2200,180,900,2500,7000,8750,10500,1250,1250,1500
+23,chance,Chance,Рандом,,,,,,,,,,,
+24,company,Airlines 2,Авиалинии 2,airlines,2200,180,900,2500,7000,8750,10500,1250,1250,1500
+25,company,Airlines 3,Авиалинии 3,airlines,2400,200,1000,3000,7500,9250,11000,1250,1250,1500
+26,vehicles,Vehicles 3,Транспорт 3,vehicles,2000,,,,,,,,1000,1200
+27,company,Restaurants 1,Рестораны 1,restaurants,2600,220,1100,3300,8000,9750,11500,1500,1500,1800
+28,company,Restaurants 2,Рестораны 2,restaurants,2600,220,1100,3300,8000,9750,11500,1500,1500,1800
+29,developers,Developers 2,Разработчики 2,developers,1500,,,,,,,,750,900
+30,company,Restaurants 3,Рестораны 3,restaurants,2800,240,1200,3600,8500,10250,12000,1500,1500,1800
+31,police,Police,Полиция,,,,,,,,,,,
+32,company,Hotels 1,Отели 1,hotels,3000,260,1300,3900,9000,11000,12750,1750,1750,2100
+33,company,Hotels 2,Отели 2,hotels,3000,260,1300,3900,9000,11000,12750,1750,1750,2100
+34,chance,Chance,Рандом,,,,,,,,,,,
+35,company,Hotels 3,Отели 3,hotels,3200,280,1500,4500,10000,12000,14000,1750,1750,2100
+36,vehicles,Vehicles 4,Транспорт 4,vehicles,2000,,,,,,,,1000,1200
+37,tax,Wealth tax,Налог на богатство,,,,,,,,,,,
+38,company,Startups 1,Стартапы 1,startups,3500,350,1750,5000,11000,13000,15000,2000,2000,2400
+39,chance,Chance,Рандом,,,,,,,,,,,
+40,company,Startups 2,Стартапы 2,startups,4000,500,2000,6000,14000,17000,20000,2000,2000,2400

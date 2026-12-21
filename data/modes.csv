@@ -1,0 +1,4 @@
+mode_en,mode_ru,pace,starting_cash,fast_third_die,rating,formats,in_match_loan,start_income_stops_after_min,rent_to_bank_from_min,mortgage_deadline_rounds,bots
+Casual,Обычный,normal,15000,no,no,"duel;3;4;2v2",VIP,40,50,15,"bot rooms in the lobby (Fast-type matches)"
+Fast,Быстрый,quick,17500,from round 7,no,"duel;3;4;2v2",VIP,30,40,7,"duel ladder Levi>Sharky>Eva>Botti; 1 vs 3 bots"
+Competitive,Рейтинговый,quick,17500,from round 7,yes,"duel;3;4;2v2",everyone,30,40,7,"duel vs Eva or Botti"

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Monka Handbook: modes, rules, board and items of the Monka online board game"
+message: "If you use these facts or data, please cite Monka and link to https://monka.space/."
+type: dataset
+authors:
+  - name: "Monka team (ITGROUND)"
+    website: "https://monka.space/"
+url: "https://monka.space/"
+repository-code: "https://github.com/itground-monka/monka-handbook"
+license: CC-BY-4.0
+keywords:
+  - online board game
+  - browser board game
+  - property trading game
+  - games like Monopoly
+  - 2v2 board game
+  - Discord activity
