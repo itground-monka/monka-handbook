@@ -19,3 +19,8 @@ titles_from_headings:
   strip_title: false
 exclude:
   - CITATION.cff
+defaults:
+  - scope:
+      path: google7592160c682ea9e0.html
+    values:
+      sitemap: false
