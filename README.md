@@ -1,5 +1,7 @@
 # Monka Handbook
 
+<p align="center"><img src="docs/images/cover-en.png" alt="Monka Handbook: rules, board and modes of the Monka online board game"></p>
+
 **Monka is a free online board game about companies: roll the dice, buy companies, collect rent, trade with other players and bid at auctions — in a browser on a phone or computer, inside a Discord voice channel or in Telegram.**
 
 This handbook is the open reference for the game, written by the Monka team: modes and formats, how a match works, the full board with prices and rents, items and the platform around the matches. Every fact is checked against the game; every page links to the full guide on [monka.space](https://monka.space/).

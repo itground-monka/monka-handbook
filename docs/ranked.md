@@ -2,6 +2,9 @@
 
 *Checked against the game on 21 December 2026 · [Русская версия](ru/ranked.md)*
 
+<p align="center"><img src="images/ranked-setup-en.webp" width="640" alt="Competitive mode in the Monka lobby: ranked duel and four-player formats"></p>
+<p align="center"><img src="images/ranked-result-en.webp" width="420" alt="Ranked match result in Monka: calibration during placement and MMR +18 after it"></p>
+
 Ranked play is the **Competitive** mode. It runs in seasons; the rating changes after every counted match.
 
 - **Formats:** duel, free-for-all for 3 or 4, and 2v2. Free-for-all tables are formed by the matchmaking queue. A 2v2 pair can get together in a room and then search as a team.
@@ -22,6 +25,8 @@ The **Bot Match** button in Competitive starts a duel against one of the two str
 ## Leaderboards and rewards
 
 The Seasons page shows the season standings plus weekly and monthly boards. Rewards for places are set per season and can include XP, keys, cases or VIP days; they are claimed under My Rewards when the period ends.
+
+<p align="center"><img src="images/leaderboard-en.webp" width="640" alt="Monka leaderboard in the lobby: top players by rating"></p>
 
 VIP does not change your rating.
 

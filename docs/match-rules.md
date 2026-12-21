@@ -10,6 +10,25 @@ A Monka match is played on a board of 40 cells. Players roll two dice, buy compa
 2. A double gives you another roll. A third double in a row sends you to jail.
 3. Resolve the cell you land on (see below). During your turn you can also upgrade, mortgage and offer trades.
 
+<p align="center"><img src="images/turn-en.webp" width="400" alt="Before the first roll in Monka: both pawns on Start and the Roll the dice button"></p>
+
+```mermaid
+flowchart TD
+    A[Roll two dice] --> B[Move your pawn]
+    B --> C{Where did you land?}
+    C -->|Unowned company| D[Buy it or send it to auction]
+    C -->|Someone else's company| E[Pay rent to the owner]
+    C -->|Chance| F[Draw a card]
+    C -->|Tax| G[Pay the tax]
+    C -->|Police| H[Go to jail]
+    D --> I{Rolled a double?}
+    E --> I
+    F --> I
+    G --> I
+    I -->|Yes, 1st or 2nd| A
+    I -->|No| J[Upgrade, mortgage, offer trades, end turn]
+```
+
 Every roll comes from a random seed of the match; items and VIP do not change the dice.
 
 ## Cells
@@ -37,6 +56,9 @@ The full board with prices and rents is in [The board](board.md).
 
 When you land on an unowned company you may buy it or send it to auction.
 
+<p align="center"><img src="images/ownership-en.webp" width="400" alt="Buying an unowned company in Monka: the Buy button after landing on a cell"></p>
+<p align="center"><img src="images/auction-en.webp" width="400" alt="An auction in Monka: a company goes under the hammer, the next player can bid 1,800 or pass"></p>
+
 - The player who sends a company to auction **cannot bid** on it.
 - The opening bid is the company's price; each next bid adds 100.
 - Each bidder has 20 seconds. Players bid in turn or pass. If a player cannot afford the next bid, the game records a pass.
@@ -48,6 +70,9 @@ Full guide: [Property auctions](https://monka.space/articles/auctions/)
 ## Rent, niches and stars
 
 Companies belong to **niches**: Perfumery, Fashion, Web services, Beverages, Airlines, Restaurants, Hotels and Startups, plus Vehicles and Developers.
+
+<p align="center"><img src="images/company-card-en.webp" width="400" alt="Company card in Monka: the Perfumery niche, rents with and without stars"></p>
+<p align="center"><img src="images/upgrade-en.webp" width="400" alt="Upgrading a company in Monka: rents for one to four stars and Gold, upgrade price and mortgage value"></p>
 
 - Owning **every company of an ordinary niche** lets you improve its companies with stars: 1★ to 4★, then Gold (level 5). Rent grows with each level.
 - One upgrade per niche per turn. In Casual, upgrades inside a niche must be built evenly.
@@ -62,9 +87,13 @@ Companies belong to **niches**: Perfumery, Fashion, Web services, Beverages, Air
 - To get it back you pay the redeem cost (payout +20%). Amounts are in [`data/board.csv`](../data/board.csv).
 - A mortgage must be redeemed within 15 rounds (7 at quick pace). Otherwise the company returns to the bank and becomes unowned.
 
+<p align="center"><img src="images/mortgage-en.webp" width="400" alt="Mortgaging a company in Monka: payout, redeem cost and rent levels"></p>
+
 ## Trades between players
 
 Offers are checked by the game before the other player sees them. A company is valued at its purchase price, or half of it if mortgaged.
+
+<p align="center"><img src="images/trade-en.webp" width="400" alt="Trade offer in Monka: two companies offered for one company plus cash, with balances after the deal"></p>
 
 | Offer | Allowed when |
 |---|---|
@@ -82,6 +111,8 @@ The checks are also in [`data/trade-rules.json`](../data/trade-rules.json). Full
 ## Loan
 
 From round 16 (round 8 at quick pace) a player can take one loan of 5,000 and must repay 5,500 within 15 rounds. In Casual and Fast the loan needs VIP; in Competitive it is open to everyone.
+
+<p align="center"><img src="images/payment-en.webp" width="400" alt="Paying rent in Monka when cash is short: mortgage companies or take a bank loan"></p>
 
 ## Timers
 

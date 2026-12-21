@@ -16,6 +16,9 @@ Between matches a Monka account collects items, trades them on the market and pl
 | VIP passes | Add VIP days when activated |
 | Player tokens, titles, stickers | Profile and table appearance |
 
+<p align="center"><img src="images/inventory-en.webp" width="640" alt="Monka inventory: field cards and dice items"></p>
+<p align="center"><img src="images/field-card-en.webp" width="640" alt="Equipping a field card from the Monka inventory onto a board cell"></p>
+
 **Rarity:** Common, Rare, Mythical, Contraband, Legendary (in Russian: Белая, Синяя, Фиолетовая, Красная, Золотая).
 
 ### How items are obtained

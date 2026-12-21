@@ -16,6 +16,9 @@
 | VIP-пропуски | Добавляют дни VIP при активации |
 | Игровые фишки, титулы, стикеры | Внешний вид профиля и стола |
 
+<p align="center"><img src="../images/inventory-ru.webp" width="640" alt="Инвентарь Monka: карты полей и кубики"></p>
+<p align="center"><img src="../images/field-card-ru.webp" width="640" alt="Установка карты поля из инвентаря Monka на клетку"></p>
+
 **Редкость:** Белая, Синяя, Фиолетовая, Красная, Золотая (по-английски Common, Rare, Mythical, Contraband, Legendary).
 
 ### Откуда берутся предметы

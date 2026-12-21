@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1 — 2026-12-21
+
+Screens from the game on every page (board, modes, rooms, turn, buying, auction, trade, upgrades, mortgage, payments, ranked, inventory), a turn diagram in the match rules, a cover image. License file is now the standard CC BY 4.0 text; credit terms are in NOTICE.md.
+
 ## v1.0 — 2026-12-21
 
 First version: modes and formats, match rules, the full board (`data/board.csv`), ranked play, playing with friends, items and the platform, FAQ, glossary and links to the guides on monka.space. English and Russian.

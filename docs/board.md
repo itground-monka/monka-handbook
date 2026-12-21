@@ -2,6 +2,8 @@
 
 *Checked against the game on 21 December 2026 · [Русская версия](ru/board.md)*
 
+<p align="center"><img src="images/board-en.webp" width="400" alt="The full 40-cell Monka board in the middle of a four-player match, with owners and rents"></p>
+
 The Monka board has 40 cells: 22 ordinary companies in 8 niches, 4 Vehicles, 2 Developers, 6 Chance cells, 2 taxes and 4 corners. The same board is used in every mode. The data is in [`data/board.csv`](../data/board.csv).
 
 ## Niches

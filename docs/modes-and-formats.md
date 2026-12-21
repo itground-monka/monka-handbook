@@ -13,6 +13,9 @@ Monka has three modes and four table formats. Every player joins from their own 
 | Free-for-all, 4 players | 4 | The last player left wins |
 | 2v2 | 4, in two teams of two | The last team left wins |
 
+<p align="center"><img src="images/formats-en.webp" width="640" alt="A four-player Monka room with timers before the match starts"></p>
+<p align="center"><img src="images/teams-2v2-en.webp" width="640" alt="A 2v2 Monka room: two teams of two players"></p>
+
 In 2v2 each player has their own token, companies and cash. Teammates can send each other money with a money-only trade, which is allowed only inside a team. Teammates still pay each other rent, and if one teammate goes bankrupt or surrenders, the whole team is out. Turns alternate between the teams.
 
 Full guides: [2v2 team matches](https://monka.space/articles/team-matches/) · [Board games for four players](https://monka.space/articles/four-players/)
@@ -28,6 +31,8 @@ Full guides: [2v2 team matches](https://monka.space/articles/team-matches/) · [
 | Rating changes | No | No | Yes |
 | Formats | Duel, 3, 4, 2v2 | Duel, 3, 4, 2v2 | Duel, 3, 4, 2v2 |
 | In-match loan | With VIP | With VIP | For everyone |
+
+<p align="center"><img src="images/modes-en.webp" width="640" alt="Quick start in the Monka lobby: Casual, Fast and Competitive match types"></p>
 
 - **Casual** is the calm way to learn and to play with friends. Upgrades inside a niche must be built evenly.
 - **Fast** adds a third die from round 7, shortens the mortgage deadline and starts with more cash, so matches move faster.

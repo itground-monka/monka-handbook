@@ -18,6 +18,8 @@ Monka runs in a browser on a phone or a computer, with nothing to install, and i
 4. A friend opens the link on their own device. If they are not signed in yet, Monka asks them to sign in and then brings them back to the same room.
 5. When everyone is seated, start the match.
 
+<p align="center"><img src="images/room-setup-en.webp" width="640" alt="Room setup in the Monka lobby: mode, format (duel, 3, 4 players, 2v2) and privacy"></p>
+
 The link works while the room is open; after the match starts it no longer lets people in. A room can be created **without timers** for a relaxed game.
 
 Full guide with pictures: [Browser games to play with friends](https://monka.space/articles/browser-games-with-friends/)
