@@ -6,8 +6,9 @@
     for (const block of blocks) {
       const graph = document.createElement("div");
       graph.className = "mermaid";
-      graph.textContent = block.querySelector("code")?.textContent ?? "";
-      block.replaceWith(graph);
+      const code = block.matches("code") ? block : block.querySelector("code");
+      graph.textContent = code?.textContent ?? "";
+      (block.closest("pre, .highlighter-rouge") ?? block).replaceWith(graph);
     }
     mermaid.initialize({ startOnLoad: false, theme: "neutral" });
     await mermaid.run();
