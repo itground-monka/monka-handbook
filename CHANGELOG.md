@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.1 — 2026-12-21
+
+Evening tournament corrected: only matches at tournament tables count (Fast, free-for-all, found from the tournament card), not every Casual or Fast match. Added how tables start, the With bots option, the late-finish rule and the link to the new tournament guide.
+
 ## v1.3 — 2026-12-21
 
 Dice, generators and styles; field cards; the evening tournament and how its MCoin turns into your own board and dice. Screens of the inventory, the dice preview, a dice capsule and its odds, the styles window, the Field screen and dice rolled on the board. Two FAQ questions, new glossary terms, tournament and customisation rows in both READMEs.

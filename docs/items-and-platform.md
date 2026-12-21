@@ -85,10 +85,12 @@ A card with a Seed hologram also gets a rainbow corner on its cell.
 
 Every day from 20:00 to 22:00 Moscow time (17:00–19:00 UTC) there is an evening tournament. The English interface shows the time in London time.
 
-- **No sign-up.** Every counted Casual or Fast match you finish during those two hours adds points.
-- **Points per match** (1st / 2nd / 3rd / 4th place): 4 players 20 / 5 / 2 / 0, 3 players 10 / 5 / 0, 1v1 10 / 0, 1v3 with bots 3 for a win. Leaving a match gives no points.
+- **Tournament tables only.** While it is on, choose *Find a tournament game* on the tournament card in the lobby. You sit at a table for up to four in the order you arrive; the first player hosts it and can start once two are seated, a full table starts at once, otherwise it starts on its own two minutes after the second player sits down. Alone for a minute, you can start a table *With bots*. Tournament tables are Fast free-for-all matches; ordinary rooms and Competitive give no tournament points. *Join* on the card is optional and only sets reminders.
+- **Points per match** (1st / 2nd / 3rd / 4th place): 4 players 20 / 5 / 2 / 0, 3 players 10 / 5 / 0, 1v1 10 / 0, 1v3 with bots 3 for a win. Leaving a match gives no points. A match started before the end counts even if it finishes later; tournament points do not change your rating.
 - **Prizes** go to the top three in MCoin: 2,000 / 1,000 / 500 in December 2026. The tournament page shows the current prizes, the table and your place.
-- A prize needs at least one match against a live opponent in that tournament; a run made only against bots does not get one.
+- A prize needs at least one match against a live opponent in that tournament; if a top-three player only played with bots, the prize goes to the next player.
+
+Full guide: [Evening tournament](https://monka.space/articles/evening-tournament/)
 
 ## From tournament MCoin to your own board and dice
 
