@@ -1,0 +1,21 @@
+title: Monka Handbook
+description: "A free online Monopoly alternative to play with friends: modes, match rules, the full board, items and the evening tournament of Monka. EN / RU."
+lang: en
+url: https://itground-monka.github.io
+baseurl: /monka-handbook
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+relative_links:
+  enabled: true
+  collections: false
+titles_from_headings:
+  enabled: true
+  strip_title: false
+exclude:
+  - CITATION.cff
