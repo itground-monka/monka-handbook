@@ -2,7 +2,7 @@
 
 <p align="center"><img src="docs/images/cover-en.png" alt="Monka Handbook: rules, board and modes of the Monka online board game"></p>
 
-**Monka is a free online board game about companies: roll the dice, buy companies, collect rent, trade with other players and bid at auctions — in a browser on a phone or computer, inside a Discord voice channel or in Telegram.**
+**Monka is a free online board game about companies and a Monopoly alternative to play with friends: roll the dice, buy companies, collect rent, trade with other players and bid at auctions — in a browser on a phone or computer, inside a Discord voice channel or in Telegram.**
 
 This handbook is the open reference for the game, written by the Monka team: modes and formats, how a match works, the full board with prices and rents, items and the platform around the matches. Every fact is checked against the game; every page links to the full guide on [monka.space](https://monka.space/).
 
@@ -15,6 +15,7 @@ This handbook is the open reference for the game, written by the Monka team: mod
 | | |
 |---|---|
 | Genre | Online board game about companies, trading and auctions |
+| Similar to | Games like Monopoly: dice, property, rent and trades, with its own board and rules |
 | Where to play | Browser on phone or computer (no download), Discord Activity, Telegram Mini App |
 | Price | Starting a regular match is free |
 | Account | Needed to join a match; sign in with Google, Discord or Telegram |
@@ -25,6 +26,18 @@ This handbook is the open reference for the game, written by the Monka team: mod
 | Match length | A duel usually takes 10–15 minutes, a four-player table about 18 |
 | Languages | English and Russian |
 | Website | https://monka.space/ |
+
+## A Monopoly alternative you can play online
+
+Looking for a Monopoly alternative or other games like Monopoly to play online with friends? Monka is built on the same family of ideas (roll the dice, buy property, collect rent, make trades) but it is its own game with its own board, companies and rules:
+
+- **Auctions.** Any company you land on and don't buy goes to an auction between the other players.
+- **Niches and stars.** Own a whole niche and upgrade companies from one to four stars, then to Gold.
+- **Formats.** A duel for two, free-for-all for three or four, or 2v2 teams.
+- **Ranked seasons.** Competitive mode with placement matches and ranks from Copper to Champion.
+- **No download.** It runs in a browser, in a Discord voice channel and in Telegram.
+
+More in the guide [Games like Monopoly to play online with friends](https://monka.space/articles/property-trading-alternatives/).
 
 ## Contents
 

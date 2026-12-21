@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2 — 2026-12-21
+
+"A Monopoly alternative you can play online" section in both READMEs, a Monopoly alternative question in the FAQ, keyword in CITATION.cff.
+
 ## v1.1 — 2026-12-21
 
 Screens from the game on every page (board, modes, rooms, turn, buying, auction, trade, upgrades, mortgage, payments, ranked, inventory), a turn diagram in the match rules, a cover image. License file is now the standard CC BY 4.0 text; credit terms are in NOTICE.md.

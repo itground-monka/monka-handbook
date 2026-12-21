@@ -8,6 +8,9 @@ A free online board game about companies. Players roll dice, buy companies, coll
 ### Is Monka the official Monopoly?
 No. Monka is an independent game with its own board, companies and rules. It is not affiliated with, endorsed by or connected to Hasbro or the Monopoly brand.
 
+### Is Monka a good Monopoly alternative?
+If you want a game like Monopoly to play online with friends, yes: dice, companies, rent and trades are at the core. Monka adds auctions for every unbought company, niches with star upgrades, 2v2 teams and ranked seasons, and it runs without a download. See [Games like Monopoly to play online](https://monka.space/articles/property-trading-alternatives/).
+
 ### Is it free?
 Starting a regular match is free. MCoin, the account currency, is used in the shop and on the market for items.
 
