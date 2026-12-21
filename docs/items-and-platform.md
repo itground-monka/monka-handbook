@@ -47,6 +47,10 @@ Dice never change the result: every roll is computed from the match seed before 
 <p align="center"><img src="images/dice-preview-en.webp" width="280" alt="3D preview of the Cyberdice dice set in Monka with one, two or three dice"> <img src="images/item-menu-en.webp" width="320" alt="Item menu of a Monka dice set: test roll, equip, sell, roll counter, Seed, disenchant"></p>
 <p align="center"><img src="images/dice-generator-en.webp" width="280" alt="Slavic Folklore dice capsule in Monka: no key required, Assemble"> <img src="images/generator-odds-en.webp" width="400" alt="Odds of an assembled die in Monka: chance of 2 to 6 matching faces and all possible faces"></p>
 
+What generators look like in a roll: each one shows both dice in its own way and adds them up, with "double" on a pair. Shots from *Spin the generator* in the generator preview, the same animation as in a match:
+
+<p align="center"><img src="images/generators-en.webp" width="720" alt="Monka dice generators in a roll: Mystic Tarot cards, Crystal and Hourglass, Mechanics Reels, Split-flap and Triple roulette, each with the total of two dice"></p>
+
 ### Styles
 
 Assembled dice have **face styles**, generators have **colours**, Classic dice have **backgrounds**. A new item starts with one look; the others open as you play:

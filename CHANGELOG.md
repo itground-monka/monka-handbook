@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.2 — 2026-12-21
+
+What generators look like in a roll: six of them (Mystic Tarot cards, Crystal, Hourglass; Mechanics Reels, Split-flap, Triple roulette) with the total of two dice, EN and RU. The handbook is also published as a site: https://itground-monka.github.io/monka-handbook/
+
 ## v1.3.1 — 2026-12-21
 
 Evening tournament corrected: only matches at tournament tables count (Fast, free-for-all, found from the tournament card), not every Casual or Fast match. Added how tables start, the With bots option, the late-finish rule and the link to the new tournament guide.
