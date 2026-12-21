@@ -46,6 +46,6 @@ This handbook is the open reference for the game, written by the Monka team: mod
 
 ## Using these facts
 
-Text and data are under [CC BY 4.0](LICENSE): reuse them with a credit to Monka and a link to https://monka.space/. The numbers describe the game on the date at the top of each page. If the game and this handbook disagree, the game is right — please [open an issue](../../issues).
+Text and data are under [CC BY 4.0](LICENSE): reuse them with a credit to Monka and a link to https://monka.space/. The Monka name, logo and game art are not covered; see [NOTICE](NOTICE.md). The numbers describe the game on the date at the top of each page. If the game and this handbook disagree, the game is right — please [open an issue](../../issues).
 
 This repository contains no game source code and no player data.
